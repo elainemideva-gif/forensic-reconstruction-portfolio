@@ -11,8 +11,8 @@ Welcome to my Digital Forensics and Incident Response (DFIR) repository. This po
 
 ## Featured Case Studies
 
-* [Case 01: Linux SSH Brute-Force & Persistence Investigation](./case-01-linux-intrusioninvestigation-report.md) -*In progress*
-* [Case 02: Network Traffic & C2 Beacon Analysis](./case-02-network-forensicsinvestigation-report.md) -*In progress*
+* [Case 01: Linux SSH Brute-Force & Persistence Investigation](./case-01-linux-intrusioninvestigation-report.md) 
+* [Case 02: Network Traffic & C2 Beacon Analysis](./case-02-network-forensicsinvestigation-report.md) 
 
 ## Forensic Tools & Scripts
 
